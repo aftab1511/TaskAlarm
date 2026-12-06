@@ -1,0 +1,38 @@
+export const STATIC_ALARMS = [
+  {
+    id: '1',
+    time: '06:00 AM',
+    label: 'Fajr & Morning Run',
+    days: 'Mon, Tue, Wed, Thu, Fri',
+    taskType: 'Tap Counter',
+    taskCount: 200,
+    isActive: true,
+  },
+  {
+    id: '2',
+    time: '07:30 AM',
+    label: '8:00 AM University Lecture',
+    days: 'Mon, Wed, Fri',
+    taskType: 'Math Challenge',
+    taskCount: 3,
+    isActive: true,
+  },
+  {
+    id: '3',
+    time: '11:30 PM',
+    label: 'Night Study Session',
+    days: 'Daily',
+    taskType: 'Voice Echo',
+    taskCount: 80,
+    isActive: false,
+  },
+  {
+    id: '4',
+    time: '09:00 AM',
+    label: 'Football Practice',
+    days: 'Sat, Sun',
+    taskType: 'Tap Counter',
+    taskCount: 100,
+    isActive: true,
+  },
+];
